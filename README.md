@@ -52,10 +52,10 @@ make re	Performs fclean followed by all (full re-compilation).
 
 ## Key Takeaways & Learned Skills
 
-    Pointers and Memory: Gained a robust understanding of memory allocation (malloc, free) and pointer arithmetic, especially in functions like ft_memcpy, ft_memmove, and ft_split.
+- Pointers and Memory: Gained a robust understanding of memory allocation (malloc, free) and pointer arithmetic, especially in functions like ft_memcpy, ft_memmove, and ft_split.
 
-    Static Libraries: Learned how to create and use a static library (.a file) using the ar command and managing dependencies with a robust Makefile.
+- Static Libraries: Learned how to create and use a static library (.a file) using the ar command and managing dependencies with a robust Makefile.
 
-    String Handling: Deep dive into how strings are represented and manipulated in C.
+- String Handling: Deep dive into how strings are represented and manipulated in C.
 
-    Code Standards (Norme): Adhered strictly to the 42 coding standard (Norme) for clean, readable, and maintainable code.
+- Code Standards: Adhered strictly to the 42 coding standard (Norme) for clean, readable, and maintainable code.
